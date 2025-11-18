@@ -1,0 +1,17 @@
+body{
+    height: 100px;
+    width: 100px;
+    margin: 0%;
+    padding: 0%;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    background-color: rgb(50, 172, 101);
+}
+
+.profile{
+    display: flex;
+    flex-direction: column;
+    border-radius: 100px;
+    padding: ;
+}
